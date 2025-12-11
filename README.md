@@ -105,5 +105,3 @@ The model's performance on the test set is evaluated against the Unit II metrics
   * **[Chaithanya Sudheer Sakamuri]** - **[Data Science Student]**
   * *Course:* Predictive Analytics (INT234)
   * *Institution:* [Lovely Professinal University]
-
-*(Remember to update the bracketed placeholders with your actual results and personal information\!)*
