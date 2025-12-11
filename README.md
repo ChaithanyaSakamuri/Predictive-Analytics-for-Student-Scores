@@ -32,7 +32,7 @@ pip install pandas numpy scikit-learn matplotlib seaborn
 
 | File | Description |
 | :--- | :--- |
-| `project_code.py` | The main script containing the full 7-step ML pipeline, comparison table output, and 7 enhanced visualizations. |
+| `code.py` | The main script containing the full 7-step ML pipeline, comparison table output, and 7 enhanced visualizations. |
 | `StudentsPerformance.csv` | The dataset used for modeling. |
 | `README.md` | This file. |
 
