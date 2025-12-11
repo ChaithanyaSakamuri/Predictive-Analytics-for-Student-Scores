@@ -102,8 +102,8 @@ The model's performance on the test set is evaluated against the Unit II metrics
 
 ## Author
 
-  * **[Your Name/GitHub Username]** - **[Your Role, e.g., Data Science Student]**
-  * *Course:* Predictive Analytics (INT234, etc.)
-  * *Institution:* [Your University/College Name]
+  * **[Chaithanya Sudheer Sakamuri]** - **[Data Science Student]**
+  * *Course:* Predictive Analytics (INT234)
+  * *Institution:* [Lovely Professinal University]
 
 *(Remember to update the bracketed placeholders with your actual results and personal information\!)*
